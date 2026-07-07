@@ -1,0 +1,20 @@
+{
+  "name": "hgpostgresql",
+  "version": "0.1.0",
+  "description": "PostgreSQL wrapper resource for FXServer",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch"
+  },
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "pg": "^8.22.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/pg": "^8.11.0",
+    "typescript": "^5.7.0"
+  }
+}
